@@ -1,0 +1,11 @@
+<div  class="display_Grid">
+ <div *ngFor="let game of games" class="card container" >
+  <img src={{game.img}} class="card-img-top game_img" alt="..."style="" >
+  <div class="card-body">
+    <h5 class="card-title">{{game.GameName}}</h5>
+    <p class="card-text">{{game.action}}</p>
+    <a href="#" class="btn btn-primary" [routerLink]="game.route">Play</a>
+    
+  </div>
+ </div>
+</div>

@@ -1,0 +1,25 @@
+
+.display_Grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem; 
+    padding: 1rem;
+    background-color:  #f3f4f6
+  
+}
+.container{
+  background-color: rgb(200, 213, 226);
+  border: 1px solid black;
+  padding: 10px;
+  margin: 10px;
+  text-align: center;
+}
+.container:hover {
+            transform: translateY(-8px); 
+        }
+.game_img{
+    width: 100%; 
+    height: 15rem;
+    object-fit: cover; 
+    border-radius: 0.75rem;
+}

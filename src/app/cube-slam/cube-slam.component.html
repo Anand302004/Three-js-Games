@@ -1,0 +1,11 @@
+<div class="ui-container">
+    <span id="player-score">{{ playerScore }}</span> - <span id="ai-score">{{ aiScore }}</span>
+</div>
+
+<div class="game-over-display" [style.display]="isGameOver ? 'block' : 'none'">
+    Game Over!
+    <p>{{ gameResult }}</p>
+    <p>Press 'R' to Restart</p>
+</div>
+
+<canvas #gameCanvas></canvas>

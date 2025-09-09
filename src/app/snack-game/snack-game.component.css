@@ -1,0 +1,43 @@
+/* snake-game.component.css */
+:host {
+  display: block;
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+canvas {
+  display: block;
+}
+
+#score-display {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  z-index: 10;
+}
+
+#game-over-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 48px;
+  display: none;
+  z-index: 10;
+  text-align: center;
+}
+
+.instruction-text {
+  font-size: 24px;
+  color: #ddd;
+}
